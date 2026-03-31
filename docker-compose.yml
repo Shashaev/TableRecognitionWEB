@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    ports:
+      - "7860:7860"
+    depends_on:
+      - api
+
+  api:
+    image: shashaevkirill/tablerecognitionapi:latest
