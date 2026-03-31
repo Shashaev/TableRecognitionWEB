@@ -10,7 +10,7 @@ FROM python:3.13-slim AS prod
 
 WORKDIR /app
 
-COPY --from=stage1 /root/.local /root/.local
+COPY --from=build /root/.local /root/.local
 COPY src src
 
 EXPOSE 7860
